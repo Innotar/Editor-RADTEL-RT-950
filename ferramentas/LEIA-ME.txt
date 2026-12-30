@@ -1,0 +1,11 @@
+﻿Editor RT-950
+
+1. Extraia o .zip inteiro antes de abrir.
+2. Abra "Abrir Editor RT-950.bat". A janela usa o Microsoft Edge do Windows.
+3. Leia o rádio ou abra um CSV do CHIRP, edite e clique em Gravar no rádio.
+
+Backups e registro: Documentos\Editor RT-950
+
+O arquivo .bat é texto: só inicia o Python oficial (pasta python, assinado pela
+Python Software Foundation) com os arquivos de texto da pasta "programa".
+Bibliotecas: bleak e winrt (MIT), pyserial (BSD).

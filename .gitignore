@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+saida/
+# dados pessoais do radio
+*.rt950
+registro.txt
+ajustes.json
