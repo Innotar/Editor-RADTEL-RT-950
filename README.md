@@ -69,9 +69,10 @@ O [manual](docs/manual.md) explica cada função.
 | Item | Situação |
 |---|---|
 | Leitura completa | Usada em um RT-950 real |
-| Gravação, correção e exclusão de canais | Usadas em um RT-950 real (versões 1.2 e 1.3) |
-| Programa da Radtel pela porta COM | Usado com um RT-950 real (versão 1.3) |
-| Encerramento da gravação e aceite de ajustes da 1.4 | Testados só no simulador |
+| Gravação, correção e exclusão de canais | Usadas em um RT-950 real (versões 1.2 a 1.4) |
+| Programa da Radtel pela porta COM | Usado com um RT-950 real (versões 1.3 e 1.4) |
+| Ajustes de APRS e de rádio FM/AM que o rádio altera sozinho | Aceitos em um RT-950 real (versão 1.4), com aviso |
+| Reinício do rádio depois de gravar | Ainda não confirmado |
 | Gravação do nome das zonas | Testada só no simulador |
 | Outros modelos | Recusados: o programa só aceita rádio que se identifica como `RT-950` |
 
