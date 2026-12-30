@@ -89,4 +89,4 @@ Transmita só nas frequências e potências permitidas pela sua licença.
 
 ## Licença
 
-Código deste projeto: [MIT](LICENSE), © 2026 Innotar. As bibliotecas usadas mantêm as próprias licenças.
+Código deste projeto: [MIT](LICENSE), © 2026 Carlos Seixas. As bibliotecas usadas mantêm as próprias licenças.
