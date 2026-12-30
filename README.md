@@ -89,4 +89,4 @@ Transmita só nas frequências e potências permitidas pela sua licença.
 
 ## Licença
 
-A licença do código deste projeto ainda não foi definida. As bibliotecas do pacote mantêm as próprias licenças.
+Código deste projeto: [MIT](LICENSE), © 2026 Innotar. As bibliotecas usadas mantêm as próprias licenças.
