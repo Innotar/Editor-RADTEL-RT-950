@@ -19,21 +19,21 @@ Também importa e exporta listas no formato CSV do CHIRP e permite usar o progra
 
 ## Requisitos
 
-| Programa | Para que serve | Quando é necessário |
-|---|---|---|
-| Windows 10 ou 11 com Bluetooth LE | Conversar com o rádio | Sempre |
-| Microsoft Edge ou Google Chrome | Mostrar a janela do programa | Sempre |
-| [Python 3.12](https://www.python.org/downloads/) | Rodar o programa pelo código deste repositório | Sempre que não usar o pacote pronto, que já traz o Python |
-| [com0com](https://sourceforge.net/projects/com0com/) | Criar o par de portas COM virtuais | Para usar o programa da Radtel (CPS) pelo Bluetooth |
+Instale tudo antes de usar o programa:
+
+| Obrigatório | Para que serve |
+|---|---|
+| Windows 10 ou 11 com Bluetooth LE | Conversar com o rádio |
+| Microsoft Edge ou Google Chrome | Mostrar a janela do programa |
+| [Python 3.12](https://www.python.org/downloads/) | Rodar o programa |
+| [com0com](https://sourceforge.net/projects/com0com/) | Criar o par de portas COM virtuais usado com o programa da Radtel (CPS) |
 
 Ao instalar o Python, marque **Add python.exe to PATH**. No com0com, crie um par de portas, por exemplo `COM10` e `COM11`:
 uma fica com o Editor RT-950 e a outra com o programa da Radtel.
 
 ## Instalação
 
-### Pelo código, com Python
-
-1. Instale o Python e, se for usar o programa da Radtel, o com0com.
+1. Instale o Python e o com0com.
 2. Nesta página, clique em **Code → Download ZIP** e extraia tudo.
 3. Abra o Prompt de Comando na pasta extraída e rode:
 
@@ -42,13 +42,7 @@ py -m pip install bleak pyserial
 py programa/main.py
 ```
 
-O primeiro comando só é necessário uma vez.
-
-### Pelo pacote pronto, sem instalar o Python
-
-1. Baixe o arquivo `Editor_RT-950_<versão>.zip` em [Releases](https://github.com/Innotar/Editor-RADTEL-RT-950/releases), quando houver uma versão publicada.
-2. Clique nele com o botão direito e escolha **Extrair tudo**.
-3. Abra `Abrir Editor RT-950.bat`.
+O primeiro comando só é necessário uma vez. Nas próximas vezes, rode só o segundo.
 
 ## Primeiros passos
 
